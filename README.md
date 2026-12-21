@@ -12,11 +12,11 @@
 
 ## Overview
 
-This project provides a Python interface for running the `bhansalisoft/linkedin-post-scraper` Apify Actor. Pass a keyword and optional result/run settings. The script waits for the Actor to finish, retrieves its dataset, and saves the returned post records to JSON.
+This project provides a Python interface for running the [bhansalisoft/linkedin-post-scraper](https://apify.com/bhansalisoft/linkedin-post-scraper) Apify Actor. Pass a keyword and optional result/run settings. The script waits for the Actor to finish, retrieves its dataset, and saves the returned post records to JSON.
 
 ### Features
 
-- Run the `bhansalisoft/linkedin-post-scraper` Apify Actor.
+- Run the [bhansalisoft/linkedin-post-scraper](https://apify.com/bhansalisoft/linkedin-post-scraper) Apify Actor.
 - Search LinkedIn posts using a keyword.
 - Configure the post `Limit`, `Run_Last`, and `Delay` inputs.
 - Retrieve dataset records after the Actor completes.
